@@ -1,17 +1,23 @@
 {
-  "generated": "2026-11-29T14:06:18.858563+00:00",
+  "generated": "2026-11-29T14:22:18.994719+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
-      "trades": 60,
-      "open": 1,
+      "trades": 61,
+      "open": 0,
       "wins": 27,
-      "win_rate": 45.0,
-      "realized": 5.16,
-      "ev_per_trade": 0.086,
-      "pnl_7d": -2.32,
-      "pnl_30d": -0.41,
+      "win_rate": 44.3,
+      "realized": 4.38,
+      "ev_per_trade": 0.072,
+      "pnl_7d": -3.09,
+      "pnl_30d": -1.19,
       "recent": [
+        {
+          "coin": "INIT",
+          "pnl": -0.78,
+          "reason": "SL_HIT",
+          "when": "2026-11-29T14:21"
+        },
         {
           "coin": "PONS",
           "pnl": -0.62,
@@ -77,12 +83,6 @@
           "pnl": 2.51,
           "reason": "TP_HIT",
           "when": "2026-11-09T19:27"
-        },
-        {
-          "coin": "FOGO",
-          "pnl": 0.41,
-          "reason": "ON_CHAIN_GONE",
-          "when": "2026-11-05T15:14"
         }
       ]
     },
@@ -256,14 +256,14 @@
     }
   },
   "autopilot": {
-    "updated": "2026-11-29T13:54:20.009006+00:00",
-    "equity_at_allocation": 296.44,
+    "updated": "2026-11-29T14:10:20.185368+00:00",
+    "equity_at_allocation": 296.01,
     "peak_equity": 361.81,
-    "drawdown_pct": 18.1,
+    "drawdown_pct": 18.2,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 45.7,
-    "budget_cap": 177.87,
+    "budget_cap": 177.6,
     "strategies": {
       "momentum": {
         "enabled": true,
