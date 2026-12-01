@@ -1,17 +1,23 @@
 {
-  "generated": "2026-12-01T22:38:48.881816+00:00",
+  "generated": "2026-12-01T22:54:49.081811+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
-      "trades": 63,
-      "open": 2,
+      "trades": 64,
+      "open": 1,
       "wins": 28,
-      "win_rate": 44.4,
-      "realized": 3.96,
-      "ev_per_trade": 0.063,
-      "pnl_7d": -2.63,
-      "pnl_30d": -1.6,
+      "win_rate": 43.8,
+      "realized": 3.23,
+      "ev_per_trade": 0.05,
+      "pnl_7d": -3.37,
+      "pnl_30d": -2.34,
       "recent": [
+        {
+          "coin": "MELANIA",
+          "pnl": -0.73,
+          "reason": "SL_HIT",
+          "when": "2026-12-01T22:49"
+        },
         {
           "coin": "XTEN",
           "pnl": -0.67,
@@ -77,12 +83,6 @@
           "pnl": -0.63,
           "reason": "MAX_HOLD",
           "when": "2026-11-20T03:51"
-        },
-        {
-          "coin": "INIT",
-          "pnl": 2.8,
-          "reason": "TP_HIT",
-          "when": "2026-11-15T11:24"
         }
       ]
     },
@@ -256,14 +256,14 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-01T22:26:50.036992+00:00",
-    "equity_at_allocation": 296.14,
+    "updated": "2026-12-01T22:42:50.181654+00:00",
+    "equity_at_allocation": 295.63,
     "peak_equity": 361.81,
-    "drawdown_pct": 18.2,
+    "drawdown_pct": 18.3,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 45.7,
-    "budget_cap": 177.68,
+    "budget_cap": 177.38,
     "strategies": {
       "momentum": {
         "enabled": true,
