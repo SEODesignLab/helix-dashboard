@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:54:49.081811+00:00",
+  "generated": "2026-12-01T23:10:49.182921+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -256,26 +256,26 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-01T22:42:50.181654+00:00",
-    "equity_at_allocation": 295.63,
+    "updated": "2026-12-01T22:58:50.344318+00:00",
+    "equity_at_allocation": 295.55,
     "peak_equity": 361.81,
     "drawdown_pct": 18.3,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 45.7,
-    "budget_cap": 177.38,
+    "budget_cap": 177.33,
     "strategies": {
       "momentum": {
         "enabled": true,
         "collateral": 4.46,
         "effective_collateral": 4.0,
         "max_open": 2,
-        "win_rate": 44.4,
-        "ev_per_trade": 0.063,
-        "trades": 63,
-        "rolling_pnl_7d": -2.63,
-        "score": -2.654,
-        "reason": "steady: EV $+0.06 WR 44%"
+        "win_rate": 43.8,
+        "ev_per_trade": 0.05,
+        "trades": 64,
+        "rolling_pnl_7d": -3.37,
+        "score": -3.224,
+        "reason": "steady: EV $+0.05 WR 44%"
       },
       "dip": {
         "enabled": false,
