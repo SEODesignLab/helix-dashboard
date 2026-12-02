@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T06:54:53.249628+00:00",
+  "generated": "2026-12-02T07:10:53.445259+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -256,8 +256,8 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-02T06:42:54.460817+00:00",
-    "equity_at_allocation": 294.86,
+    "updated": "2026-12-02T06:58:54.518532+00:00",
+    "equity_at_allocation": 294.85,
     "peak_equity": 361.81,
     "drawdown_pct": 18.5,
     "governor": "caution",
