@@ -1,17 +1,23 @@
 {
-  "generated": "2026-12-03T22:39:14.324880+00:00",
+  "generated": "2026-12-03T22:55:14.467031+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
-      "trades": 65,
-      "open": 1,
+      "trades": 66,
+      "open": 0,
       "wins": 29,
-      "win_rate": 44.6,
-      "realized": 3.27,
-      "ev_per_trade": 0.05,
-      "pnl_7d": -1.68,
-      "pnl_30d": -2.3,
+      "win_rate": 43.9,
+      "realized": 2.53,
+      "ev_per_trade": 0.038,
+      "pnl_7d": -2.41,
+      "pnl_30d": -3.04,
       "recent": [
+        {
+          "coin": "ALGO",
+          "pnl": -0.74,
+          "reason": "SL_HIT",
+          "when": "2026-12-03T22:41"
+        },
         {
           "coin": "USELESS",
           "pnl": 0.04,
@@ -77,12 +83,6 @@
           "pnl": -1.58,
           "reason": "SL_HIT",
           "when": "2026-11-24T09:28"
-        },
-        {
-          "coin": "kLUNC",
-          "pnl": -1.54,
-          "reason": "SL_HIT",
-          "when": "2026-11-20T09:10"
         }
       ]
     },
@@ -256,26 +256,26 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-03T22:27:15.472421+00:00",
-    "equity_at_allocation": 292.95,
+    "updated": "2026-12-03T22:43:15.615386+00:00",
+    "equity_at_allocation": 292.92,
     "peak_equity": 361.81,
     "drawdown_pct": 19.0,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.17,
-    "budget_cap": 175.77,
+    "budget_cap": 175.75,
     "strategies": {
       "momentum": {
         "enabled": true,
         "collateral": 4.46,
         "effective_collateral": 4.0,
         "max_open": 2,
-        "win_rate": 44.6,
-        "ev_per_trade": 0.05,
-        "trades": 65,
-        "rolling_pnl_7d": -1.68,
-        "score": -2.371,
-        "reason": "steady: EV $+0.05 WR 45%"
+        "win_rate": 43.9,
+        "ev_per_trade": 0.038,
+        "trades": 66,
+        "rolling_pnl_7d": -2.41,
+        "score": -2.934,
+        "reason": "steady: EV $+0.04 WR 44%"
       },
       "dip": {
         "enabled": false,
