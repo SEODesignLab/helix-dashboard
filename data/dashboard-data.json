@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:03:07.101891+00:00",
+  "generated": "2026-12-03T09:19:07.261223+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -94,7 +94,7 @@
       "realized": -3.49,
       "ev_per_trade": -0.03,
       "pnl_7d": 0,
-      "pnl_30d": -8.17,
+      "pnl_30d": -6.79,
       "recent": [
         {
           "coin": "XPL",
@@ -256,14 +256,14 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-03T08:51:08.215940+00:00",
-    "equity_at_allocation": 293.9,
+    "updated": "2026-12-03T09:07:08.426072+00:00",
+    "equity_at_allocation": 293.73,
     "peak_equity": 361.81,
     "drawdown_pct": 18.8,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.17,
-    "budget_cap": 176.34,
+    "budget_cap": 176.24,
     "strategies": {
       "momentum": {
         "enabled": true,
