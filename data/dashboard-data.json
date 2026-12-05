@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T15:11:35.589062+00:00",
+  "generated": "2026-12-05T15:27:35.709164+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -10,7 +10,7 @@
       "realized": 0.75,
       "ev_per_trade": 0.011,
       "pnl_7d": -4.41,
-      "pnl_30d": -4.97,
+      "pnl_30d": -5.38,
       "recent": [
         {
           "coin": "BIGTIME",
@@ -256,14 +256,14 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-05T14:59:36.768676+00:00",
-    "equity_at_allocation": 298.66,
+    "updated": "2026-12-05T15:15:36.872987+00:00",
+    "equity_at_allocation": 298.74,
     "peak_equity": 361.81,
-    "drawdown_pct": 17.5,
+    "drawdown_pct": 17.4,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.17,
-    "budget_cap": 179.2,
+    "budget_cap": 179.24,
     "strategies": {
       "momentum": {
         "enabled": true,
