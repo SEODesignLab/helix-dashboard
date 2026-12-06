@@ -1,17 +1,23 @@
 {
-  "generated": "2026-12-06T22:07:51.728656+00:00",
+  "generated": "2026-12-06T22:23:51.854873+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
-      "trades": 71,
-      "open": 2,
+      "trades": 72,
+      "open": 1,
       "wins": 32,
-      "win_rate": 45.1,
-      "realized": 4.54,
-      "ev_per_trade": 0.064,
-      "pnl_7d": 0.16,
-      "pnl_30d": -1.59,
+      "win_rate": 44.4,
+      "realized": 4.52,
+      "ev_per_trade": 0.063,
+      "pnl_7d": 0.14,
+      "pnl_30d": -1.62,
       "recent": [
+        {
+          "coin": "GRAM",
+          "pnl": -0.02,
+          "reason": "MAX_HOLD",
+          "when": "2026-12-06T22:07"
+        },
         {
           "coin": "MET",
           "pnl": 1.29,
@@ -77,12 +83,6 @@
           "pnl": -0.78,
           "reason": "SL_HIT",
           "when": "2026-11-29T14:21"
-        },
-        {
-          "coin": "PONS",
-          "pnl": -0.62,
-          "reason": "SL_HIT",
-          "when": "2026-11-27T17:25"
         }
       ]
     },
@@ -256,26 +256,26 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-06T21:55:52.888219+00:00",
-    "equity_at_allocation": 303.3,
+    "updated": "2026-12-06T22:11:52.984796+00:00",
+    "equity_at_allocation": 303.14,
     "peak_equity": 361.81,
     "drawdown_pct": 16.2,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.17,
-    "budget_cap": 181.98,
+    "budget_cap": 181.89,
     "strategies": {
       "momentum": {
         "enabled": true,
         "collateral": 4.46,
         "effective_collateral": 4.0,
         "max_open": 2,
-        "win_rate": 45.1,
-        "ev_per_trade": 0.064,
-        "trades": 71,
-        "rolling_pnl_7d": 0.16,
-        "score": -0.572,
-        "reason": "steady: EV $+0.06 WR 45%"
+        "win_rate": 44.4,
+        "ev_per_trade": 0.063,
+        "trades": 72,
+        "rolling_pnl_7d": 0.14,
+        "score": -0.589,
+        "reason": "steady: EV $+0.06 WR 44%"
       },
       "dip": {
         "enabled": false,
