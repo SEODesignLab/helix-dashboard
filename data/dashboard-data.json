@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T05:19:55.413531+00:00",
+  "generated": "2026-12-07T05:35:55.557770+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -256,7 +256,7 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-07T05:07:56.515241+00:00",
+    "updated": "2026-12-07T05:23:56.722034+00:00",
     "equity_at_allocation": 304.97,
     "peak_equity": 361.81,
     "drawdown_pct": 15.7,
