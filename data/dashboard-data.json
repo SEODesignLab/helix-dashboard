@@ -1,17 +1,23 @@
 {
-  "generated": "2026-12-07T12:47:59.634837+00:00",
+  "generated": "2026-12-07T13:03:59.771584+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
-      "trades": 73,
-      "open": 1,
-      "wins": 33,
-      "win_rate": 45.2,
-      "realized": 5.71,
-      "ev_per_trade": 0.078,
-      "pnl_7d": 1.33,
-      "pnl_30d": -0.42,
+      "trades": 74,
+      "open": 0,
+      "wins": 34,
+      "win_rate": 45.9,
+      "realized": 6.38,
+      "ev_per_trade": 0.086,
+      "pnl_7d": 2.0,
+      "pnl_30d": 0.25,
       "recent": [
+        {
+          "coin": "KAS",
+          "pnl": 0.68,
+          "reason": "SL_HIT",
+          "when": "2026-12-07T12:48"
+        },
         {
           "coin": "ZETA",
           "pnl": 1.19,
@@ -77,12 +83,6 @@
           "pnl": -0.67,
           "reason": "SL_HIT",
           "when": "2026-12-01T14:23"
-        },
-        {
-          "coin": "PONS",
-          "pnl": 0.26,
-          "reason": "MAX_HOLD",
-          "when": "2026-11-30T23:54"
         }
       ]
     },
@@ -256,26 +256,26 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-07T12:36:00.748419+00:00",
-    "equity_at_allocation": 305.0,
+    "updated": "2026-12-07T12:52:00.942777+00:00",
+    "equity_at_allocation": 304.96,
     "peak_equity": 361.81,
     "drawdown_pct": 15.7,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.17,
-    "budget_cap": 183.0,
+    "budget_cap": 182.98,
     "strategies": {
       "momentum": {
         "enabled": true,
         "collateral": 4.46,
         "effective_collateral": 4.0,
         "max_open": 2,
-        "win_rate": 45.2,
-        "ev_per_trade": 0.078,
-        "trades": 73,
-        "rolling_pnl_7d": 1.33,
-        "score": 0.324,
-        "reason": "steady: EV $+0.08 WR 45%"
+        "win_rate": 45.9,
+        "ev_per_trade": 0.086,
+        "trades": 74,
+        "rolling_pnl_7d": 2.0,
+        "score": 0.84,
+        "reason": "steady: EV $+0.09 WR 46%"
       },
       "dip": {
         "enabled": false,
