@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:28:02.938182+00:00",
+  "generated": "2026-12-07T19:44:03.080193+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -256,14 +256,14 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-07T19:16:04.113129+00:00",
-    "equity_at_allocation": 305.18,
+    "updated": "2026-12-07T19:32:04.384342+00:00",
+    "equity_at_allocation": 305.17,
     "peak_equity": 361.81,
     "drawdown_pct": 15.7,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.17,
-    "budget_cap": 183.11,
+    "budget_cap": 183.1,
     "strategies": {
       "momentum": {
         "enabled": true,
