@@ -1,17 +1,23 @@
 {
-  "generated": "2026-12-08T15:44:13.910286+00:00",
+  "generated": "2026-12-08T16:00:14.083437+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
-      "trades": 75,
-      "open": 1,
-      "wins": 34,
-      "win_rate": 45.3,
-      "realized": 4.94,
-      "ev_per_trade": 0.066,
-      "pnl_7d": 0.98,
-      "pnl_30d": -1.19,
+      "trades": 76,
+      "open": 0,
+      "wins": 35,
+      "win_rate": 46.1,
+      "realized": 5.57,
+      "ev_per_trade": 0.073,
+      "pnl_7d": 1.6,
+      "pnl_30d": -0.56,
       "recent": [
+        {
+          "coin": "XTEN",
+          "pnl": 0.63,
+          "reason": "ON_CHAIN_GONE",
+          "when": "2026-12-08T15:47"
+        },
         {
           "coin": "APE",
           "pnl": -1.44,
@@ -77,12 +83,6 @@
           "pnl": 0.04,
           "reason": "SL_HIT",
           "when": "2026-12-02T03:24"
-        },
-        {
-          "coin": "MELANIA",
-          "pnl": -0.73,
-          "reason": "SL_HIT",
-          "when": "2026-12-01T22:49"
         }
       ]
     },
@@ -256,26 +256,26 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-08T15:32:15.030362+00:00",
-    "equity_at_allocation": 303.4,
+    "updated": "2026-12-08T15:48:15.184802+00:00",
+    "equity_at_allocation": 303.07,
     "peak_equity": 361.81,
-    "drawdown_pct": 16.1,
+    "drawdown_pct": 16.2,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.39,
-    "budget_cap": 182.04,
+    "budget_cap": 181.84,
     "strategies": {
       "momentum": {
         "enabled": true,
         "collateral": 4.57,
         "effective_collateral": 4.0,
         "max_open": 2,
-        "win_rate": 45.3,
-        "ev_per_trade": 0.066,
-        "trades": 75,
-        "rolling_pnl_7d": 0.98,
-        "score": 0.159,
-        "reason": "steady: EV $+0.07 WR 45%"
+        "win_rate": 46.1,
+        "ev_per_trade": 0.073,
+        "trades": 76,
+        "rolling_pnl_7d": 1.6,
+        "score": 0.636,
+        "reason": "steady: EV $+0.07 WR 46%"
       },
       "dip": {
         "enabled": false,
