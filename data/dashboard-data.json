@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T14:08:13.063406+00:00",
+  "generated": "2026-12-08T14:24:13.200968+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -9,7 +9,7 @@
       "win_rate": 45.9,
       "realized": 6.38,
       "ev_per_trade": 0.086,
-      "pnl_7d": 1.74,
+      "pnl_7d": 2.42,
       "pnl_30d": 0.25,
       "recent": [
         {
@@ -94,7 +94,7 @@
       "realized": -3.49,
       "ev_per_trade": -0.03,
       "pnl_7d": 0,
-      "pnl_30d": -1.87,
+      "pnl_30d": -1.07,
       "recent": [
         {
           "coin": "XPL",
@@ -256,14 +256,14 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-08T13:56:14.377871+00:00",
-    "equity_at_allocation": 303.68,
+    "updated": "2026-12-08T14:12:14.333814+00:00",
+    "equity_at_allocation": 303.47,
     "peak_equity": 361.81,
     "drawdown_pct": 16.1,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.39,
-    "budget_cap": 182.21,
+    "budget_cap": 182.08,
     "strategies": {
       "momentum": {
         "enabled": true,
