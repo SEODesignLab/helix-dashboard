@@ -1,17 +1,23 @@
 {
-  "generated": "2026-12-08T14:40:13.341122+00:00",
+  "generated": "2026-12-08T14:56:13.488041+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
-      "trades": 74,
-      "open": 2,
+      "trades": 75,
+      "open": 1,
       "wins": 34,
-      "win_rate": 45.9,
-      "realized": 6.38,
-      "ev_per_trade": 0.086,
-      "pnl_7d": 2.42,
-      "pnl_30d": 0.25,
+      "win_rate": 45.3,
+      "realized": 4.94,
+      "ev_per_trade": 0.066,
+      "pnl_7d": 0.98,
+      "pnl_30d": -1.19,
       "recent": [
+        {
+          "coin": "APE",
+          "pnl": -1.44,
+          "reason": "SL_HIT",
+          "when": "2026-12-08T14:40"
+        },
         {
           "coin": "KAS",
           "pnl": 0.68,
@@ -77,12 +83,6 @@
           "pnl": -0.73,
           "reason": "SL_HIT",
           "when": "2026-12-01T22:49"
-        },
-        {
-          "coin": "XTEN",
-          "pnl": -0.67,
-          "reason": "SL_HIT",
-          "when": "2026-12-01T14:23"
         }
       ]
     },
@@ -256,26 +256,26 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-08T14:28:14.532554+00:00",
-    "equity_at_allocation": 303.42,
+    "updated": "2026-12-08T14:44:14.670352+00:00",
+    "equity_at_allocation": 303.5,
     "peak_equity": 361.81,
     "drawdown_pct": 16.1,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.39,
-    "budget_cap": 182.05,
+    "budget_cap": 182.1,
     "strategies": {
       "momentum": {
         "enabled": true,
         "collateral": 4.57,
         "effective_collateral": 4.0,
         "max_open": 2,
-        "win_rate": 45.9,
-        "ev_per_trade": 0.086,
-        "trades": 74,
-        "rolling_pnl_7d": 2.42,
-        "score": 1.265,
-        "reason": "steady: EV $+0.09 WR 46%"
+        "win_rate": 45.3,
+        "ev_per_trade": 0.066,
+        "trades": 75,
+        "rolling_pnl_7d": 0.98,
+        "score": 0.159,
+        "reason": "steady: EV $+0.07 WR 45%"
       },
       "dip": {
         "enabled": false,
