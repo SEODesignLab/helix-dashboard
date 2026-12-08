@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:40:17.479075+00:00",
+  "generated": "2026-12-08T22:56:17.616329+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -9,7 +9,7 @@
       "win_rate": 46.1,
       "realized": 5.57,
       "ev_per_trade": 0.073,
-      "pnl_7d": 1.6,
+      "pnl_7d": 2.34,
       "pnl_30d": -0.56,
       "recent": [
         {
@@ -256,7 +256,7 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-08T22:28:18.637721+00:00",
+    "updated": "2026-12-08T22:44:18.743772+00:00",
     "equity_at_allocation": 302.92,
     "peak_equity": 361.81,
     "drawdown_pct": 16.3,
