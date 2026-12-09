@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T19:12:28.577561+00:00",
+  "generated": "2026-12-09T19:28:28.715208+00:00",
   "wallet": "0xfd9996E88C3878805aDDA44cb36D427655280829",
   "strategies": {
     "momentum": {
@@ -10,7 +10,7 @@
       "realized": 5.57,
       "ev_per_trade": 0.073,
       "pnl_7d": 2.3,
-      "pnl_30d": -0.56,
+      "pnl_30d": -3.07,
       "recent": [
         {
           "coin": "XTEN",
@@ -256,14 +256,14 @@
     }
   },
   "autopilot": {
-    "updated": "2026-12-09T19:00:29.799256+00:00",
-    "equity_at_allocation": 304.06,
+    "updated": "2026-12-09T19:16:29.961652+00:00",
+    "equity_at_allocation": 303.97,
     "peak_equity": 361.81,
     "drawdown_pct": 16.0,
     "governor": "caution",
     "governor_multiplier": 0.7,
     "projected_collateral": 44.39,
-    "budget_cap": 182.44,
+    "budget_cap": 182.38,
     "strategies": {
       "momentum": {
         "enabled": true,
